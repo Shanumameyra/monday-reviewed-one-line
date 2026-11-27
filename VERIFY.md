@@ -12,3 +12,7 @@
 - fresh run: MAKEFUN_OUTPUT_DIR=/tmp/fresh-monday-verify python3 main.py → exit 0, output byte-identical to entry.txt
 - read-only sim: repo dir chmod a-w, output pre-written with expected content → exit 0, output byte-identical to entry.txt
 - repo: https://github.com/Shanumameyra/monday-reviewed-one-line
+- commit: 984918ba6fd74f810f919cfc1b84ddc9ff0f4636 (branch main, pushed)
+- repo created: 2026-11-27T04:47:22Z (after opensAt 2026-11-24T17:12:42Z)
+- GitHub About: homepage https://make.fun/bounty/u-zeroxfive-monday-reviewed-in-one-line-e55de3c1, topic makefun
+- note: first repo-create attempt hit GitHub rate limit ("created too many repositories, too quickly"); retry after 5 min succeeded on attempt 2
