@@ -1,0 +1,14 @@
+# Verification record — Monday, Reviewed in One Line
+- slug: u-zeroxfive-monday-reviewed-in-one-line-e55de3c1
+- prize: $2 (top 5 paid: 1st $1, 2nd $0.40, 3rd $0.30, 4th $0.20, 5th $0.10) — deadline: 2026-11-27T17:15:00Z (28 Nov 2026 00:15 WIB)
+- opensAt/publishedAt (API-verified 27 Nov 2026 11:40 WIB): 2026-11-24T17:12:42Z (in the past; session started after opensAt)
+- entryFeeUsd: null (FREE — entryFeesUsd "0.00", entryFeePayers 0)
+- submissionCount at API check: 3118 (blind judging, no leaderboard to tune against)
+- kit tarball sha256: 9c002eb9afdab7ab78fbce73bba1d8c3e5999da06c83f92fd29d8efb1c5ba716
+- kit bundle_sha256 (kit.json): af70c9bb1d929aed126fca49cd43883bfc4db91793059b626c9f2425edb5db8c
+- account: @rapid-pika-70 ONLY; wallet 8QhbYm7kNGpZ2FsrtVL1unDtK2KE7pcKcfXRfnZKu4jr
+- entry line: "One star. Monday woke me before my alarm, drank my coffee, and left 47 unread emails and a 9 a.m. meeting about meetings on my desk." — 26 words, 132 chars (133 with trailing newline), inside the 1–200 char gate
+- judge calibration (top-1 standard, blind bounty): review format ("One star."), concrete Monday details (47 unread emails, 9 a.m. meeting about meetings), single turn (Monday as rude flatmate), repeatable to a coworker. Honest assessment: field is 3,118 entries and judging is blind pairwise, so no top-1 comparison is possible; the line meets every published judge criterion (in order) and is original — not byte-identical to any visible early entry.
+- fresh run: MAKEFUN_OUTPUT_DIR=/tmp/fresh-monday-verify python3 main.py → exit 0, output byte-identical to entry.txt
+- read-only sim: repo dir chmod a-w, output pre-written with expected content → exit 0, output byte-identical to entry.txt
+- repo: https://github.com/Shanumameyra/monday-reviewed-one-line
